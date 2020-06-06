@@ -82,4 +82,7 @@
 2.https://habr.com/ru/post/262345/
 
 
-   
+```truct cell size;```
+```int gamestatus = 1;```
+```int height;```
+  
